@@ -114,8 +114,7 @@
     const clean = ds.replace(/^\/+|\/+$/g, "");
     const host = (window.DATA_HOST || "/resolver-data/").replace(/\/+$/, "");
     if (classicLink) {
-      classicLink.href = window.STATIC_PUBLIC_SITE
-        ? `../board/?data-source=/${clean}/`
+      classicLink.href = (window.STATIC_PUBLIC_SITE || window.OFFLINE_ARCHIVE_SITE) ? `../board/?data-source=/${clean}/`
         : (isDemoMode
           ? "/resolver/?classic=1&data-source=/demo/"
           : `/resolver/?classic=1&data-source=/${clean}/`);
@@ -164,8 +163,7 @@
     stopAuto();
     isDemoMode = true;
     if (classicLink) {
-      classicLink.href = window.STATIC_PUBLIC_SITE
-        ? "../board/?data-source=/43/"
+      classicLink.href = (window.STATIC_PUBLIC_SITE || window.OFFLINE_ARCHIVE_SITE) ? "../board/?data-source=/43/"
         : "/resolver/?classic=1&data-source=/demo/";
     }
     elModeBadge.textContent = "DEMO 69人演练";

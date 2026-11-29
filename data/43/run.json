@@ -1,1 +1,5486 @@
-[]
+[
+  {
+    "team_id": "kh_26_1_2026110123",
+    "problem_id": 2,
+    "timestamp": 306,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 6,
+    "timestamp": 331,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 13,
+    "timestamp": 394,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110126",
+    "problem_id": 2,
+    "timestamp": 452,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 13,
+    "timestamp": 479,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 8,
+    "timestamp": 500,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 2,
+    "timestamp": 517,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 2,
+    "timestamp": 589,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 13,
+    "timestamp": 665,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 13,
+    "timestamp": 680,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 2,
+    "timestamp": 756,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 6,
+    "timestamp": 769,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 6,
+    "timestamp": 801,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 5,
+    "timestamp": 803,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 6,
+    "timestamp": 874,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110150",
+    "problem_id": 6,
+    "timestamp": 880,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 5,
+    "timestamp": 900,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 2,
+    "timestamp": 906,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110319",
+    "problem_id": 2,
+    "timestamp": 909,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 13,
+    "timestamp": 910,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 2,
+    "timestamp": 937,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 0,
+    "timestamp": 954,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 0,
+    "timestamp": 970,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110418",
+    "problem_id": 6,
+    "timestamp": 986,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110319",
+    "problem_id": 2,
+    "timestamp": 988,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110418",
+    "problem_id": 6,
+    "timestamp": 1011,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 0,
+    "timestamp": 1018,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 6,
+    "timestamp": 1022,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 0,
+    "timestamp": 1030,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 2,
+    "timestamp": 1031,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 2,
+    "timestamp": 1058,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 8,
+    "timestamp": 1073,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 6,
+    "timestamp": 1087,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 13,
+    "timestamp": 1090,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 0,
+    "timestamp": 1103,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110319",
+    "problem_id": 2,
+    "timestamp": 1120,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 13,
+    "timestamp": 1150,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 6,
+    "timestamp": 1150,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026110123",
+    "problem_id": 10,
+    "timestamp": 1161,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 4,
+    "timestamp": 1166,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 8,
+    "timestamp": 1182,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 0,
+    "timestamp": 1208,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 0,
+    "timestamp": 1211,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110319",
+    "problem_id": 2,
+    "timestamp": 1217,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 6,
+    "timestamp": 1267,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 6,
+    "timestamp": 1269,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 13,
+    "timestamp": 1271,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 0,
+    "timestamp": 1288,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 0,
+    "timestamp": 1303,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 13,
+    "timestamp": 1304,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 0,
+    "timestamp": 1330,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 0,
+    "timestamp": 1336,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 8,
+    "timestamp": 1363,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 6,
+    "timestamp": 1379,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110150",
+    "problem_id": 13,
+    "timestamp": 1405,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 13,
+    "timestamp": 1441,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 0,
+    "timestamp": 1448,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 0,
+    "timestamp": 1475,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_1_2026490127",
+    "problem_id": 6,
+    "timestamp": 1540,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 13,
+    "timestamp": 1548,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 13,
+    "timestamp": 1559,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026490127",
+    "problem_id": 6,
+    "timestamp": 1575,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 13,
+    "timestamp": 1586,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110449",
+    "problem_id": 6,
+    "timestamp": 1589,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 0,
+    "timestamp": 1611,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 6,
+    "timestamp": 1619,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 13,
+    "timestamp": 1643,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026490127",
+    "problem_id": 6,
+    "timestamp": 1664,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 13,
+    "timestamp": 1704,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026490127",
+    "problem_id": 6,
+    "timestamp": 1705,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 0,
+    "timestamp": 1706,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110123",
+    "problem_id": 13,
+    "timestamp": 1719,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 0,
+    "timestamp": 1720,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 6,
+    "timestamp": 1726,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110342",
+    "problem_id": 13,
+    "timestamp": 1751,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110418",
+    "problem_id": 6,
+    "timestamp": 1759,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110422",
+    "problem_id": 0,
+    "timestamp": 1769,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 6,
+    "timestamp": 1778,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 6,
+    "timestamp": 1820,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110225",
+    "problem_id": 6,
+    "timestamp": 1878,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 6,
+    "timestamp": 1968,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 5,
+    "timestamp": 1986,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 13,
+    "timestamp": 1995,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110225",
+    "problem_id": 6,
+    "timestamp": 2005,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 5,
+    "timestamp": 2022,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 6,
+    "timestamp": 2053,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 6,
+    "timestamp": 2121,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 6,
+    "timestamp": 2140,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110435",
+    "problem_id": 0,
+    "timestamp": 2161,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 6,
+    "timestamp": 2168,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 6,
+    "timestamp": 2179,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 2186,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110225",
+    "problem_id": 6,
+    "timestamp": 2237,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 0,
+    "timestamp": 2242,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 6,
+    "timestamp": 2254,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110369",
+    "problem_id": 0,
+    "timestamp": 2326,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 6,
+    "timestamp": 2352,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 6,
+    "timestamp": 2353,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 6,
+    "timestamp": 2385,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 6,
+    "timestamp": 2431,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110449",
+    "problem_id": 6,
+    "timestamp": 2432,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 0,
+    "timestamp": 2437,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 5,
+    "timestamp": 2440,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 5,
+    "timestamp": 2463,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 6,
+    "timestamp": 2545,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 6,
+    "timestamp": 2566,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 6,
+    "timestamp": 2581,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 6,
+    "timestamp": 2603,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 6,
+    "timestamp": 2640,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 8,
+    "timestamp": 2651,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 6,
+    "timestamp": 2659,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 6,
+    "timestamp": 2719,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 12,
+    "timestamp": 2720,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 6,
+    "timestamp": 2741,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 6,
+    "timestamp": 2791,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 0,
+    "timestamp": 2813,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110225",
+    "problem_id": 4,
+    "timestamp": 2814,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 12,
+    "timestamp": 2848,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 5,
+    "timestamp": 2958,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 8,
+    "timestamp": 2960,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 6,
+    "timestamp": 2969,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 6,
+    "timestamp": 3013,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110144",
+    "problem_id": 0,
+    "timestamp": 3018,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 6,
+    "timestamp": 3031,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 8,
+    "timestamp": 3031,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110369",
+    "problem_id": 4,
+    "timestamp": 3039,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 5,
+    "timestamp": 3046,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 5,
+    "timestamp": 3063,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 14,
+    "timestamp": 3069,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 6,
+    "timestamp": 3072,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 5,
+    "timestamp": 3087,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110126",
+    "problem_id": 5,
+    "timestamp": 3089,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 0,
+    "timestamp": 3101,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 6,
+    "timestamp": 3106,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 6,
+    "timestamp": 3124,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 6,
+    "timestamp": 3128,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 4,
+    "timestamp": 3134,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 5,
+    "timestamp": 3160,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_5_2026110503",
+    "problem_id": 4,
+    "timestamp": 3180,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110418",
+    "problem_id": 6,
+    "timestamp": 3217,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110144",
+    "problem_id": 0,
+    "timestamp": 3218,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110369",
+    "problem_id": 4,
+    "timestamp": 3219,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 8,
+    "timestamp": 3229,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110126",
+    "problem_id": 5,
+    "timestamp": 3231,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 6,
+    "timestamp": 3280,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 6,
+    "timestamp": 3280,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 5,
+    "timestamp": 3308,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 8,
+    "timestamp": 3312,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 4,
+    "timestamp": 3330,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110411",
+    "problem_id": 5,
+    "timestamp": 3332,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 6,
+    "timestamp": 3353,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 6,
+    "timestamp": 3354,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 4,
+    "timestamp": 3363,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 4,
+    "timestamp": 3377,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 5,
+    "timestamp": 3378,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 0,
+    "timestamp": 3397,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 6,
+    "timestamp": 3400,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490204",
+    "problem_id": 13,
+    "timestamp": 3431,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 6,
+    "timestamp": 3434,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 0,
+    "timestamp": 3449,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110427",
+    "problem_id": 8,
+    "timestamp": 3469,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 6,
+    "timestamp": 3480,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_25_1_2025110143",
+    "problem_id": 1,
+    "timestamp": 3502,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110449",
+    "problem_id": 2,
+    "timestamp": 3515,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 4,
+    "timestamp": 3532,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 0,
+    "timestamp": 3532,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_25_1_2025110143",
+    "problem_id": 1,
+    "timestamp": 3541,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 4,
+    "timestamp": 3547,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110123",
+    "problem_id": 5,
+    "timestamp": 3552,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110127",
+    "problem_id": 13,
+    "timestamp": 3567,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 8,
+    "timestamp": 3569,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110328",
+    "problem_id": 0,
+    "timestamp": 3583,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 0,
+    "timestamp": 3585,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_25_1_2025110143",
+    "problem_id": 1,
+    "timestamp": 3587,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 0,
+    "timestamp": 3600,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 0,
+    "timestamp": 3605,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 0,
+    "timestamp": 3632,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 5,
+    "timestamp": 3647,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110126",
+    "problem_id": 5,
+    "timestamp": 3649,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 6,
+    "timestamp": 3655,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110328",
+    "problem_id": 0,
+    "timestamp": 3661,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490204",
+    "problem_id": 13,
+    "timestamp": 3684,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 5,
+    "timestamp": 3684,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110411",
+    "problem_id": 5,
+    "timestamp": 3708,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026490127",
+    "problem_id": 0,
+    "timestamp": 3710,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110449",
+    "problem_id": 2,
+    "timestamp": 3738,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 4,
+    "timestamp": 3746,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 4,
+    "timestamp": 3753,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 8,
+    "timestamp": 3769,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110449",
+    "problem_id": 2,
+    "timestamp": 3774,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490204",
+    "problem_id": 13,
+    "timestamp": 3789,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 0,
+    "timestamp": 3797,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 0,
+    "timestamp": 3828,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110411",
+    "problem_id": 5,
+    "timestamp": 3836,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 6,
+    "timestamp": 3852,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 4,
+    "timestamp": 3879,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 4,
+    "timestamp": 3884,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 6,
+    "timestamp": 3892,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 6,
+    "timestamp": 3894,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110411",
+    "problem_id": 5,
+    "timestamp": 3910,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 0,
+    "timestamp": 3937,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 13,
+    "timestamp": 3953,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110308",
+    "problem_id": 6,
+    "timestamp": 3960,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 6,
+    "timestamp": 3972,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 6,
+    "timestamp": 3986,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 4,
+    "timestamp": 3993,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110411",
+    "problem_id": 5,
+    "timestamp": 4060,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 0,
+    "timestamp": 4097,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 0,
+    "timestamp": 4099,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 4,
+    "timestamp": 4103,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 14,
+    "timestamp": 4115,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 0,
+    "timestamp": 4130,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110449",
+    "problem_id": 6,
+    "timestamp": 4184,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 4,
+    "timestamp": 4193,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 2,
+    "timestamp": 4196,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 2,
+    "timestamp": 4202,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 6,
+    "timestamp": 4202,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 0,
+    "timestamp": 4209,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 0,
+    "timestamp": 4225,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 13,
+    "timestamp": 4246,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 4,
+    "timestamp": 4253,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110308",
+    "problem_id": 6,
+    "timestamp": 4258,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 0,
+    "timestamp": 4284,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 6,
+    "timestamp": 4289,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 4,
+    "timestamp": 4296,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 0,
+    "timestamp": 4305,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110225",
+    "problem_id": 8,
+    "timestamp": 4317,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 6,
+    "timestamp": 4320,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 0,
+    "timestamp": 4340,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 13,
+    "timestamp": 4352,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 0,
+    "timestamp": 4365,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 8,
+    "timestamp": 4379,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 0,
+    "timestamp": 4422,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 13,
+    "timestamp": 4436,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110308",
+    "problem_id": 6,
+    "timestamp": 4441,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 0,
+    "timestamp": 4445,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 4,
+    "timestamp": 4446,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 0,
+    "timestamp": 4459,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110328",
+    "problem_id": 0,
+    "timestamp": 4471,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 0,
+    "timestamp": 4479,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 4,
+    "timestamp": 4480,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 0,
+    "timestamp": 4497,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 5,
+    "timestamp": 4498,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 6,
+    "timestamp": 4500,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 0,
+    "timestamp": 4527,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110545",
+    "problem_id": 6,
+    "timestamp": 4556,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 0,
+    "timestamp": 4560,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 4596,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110328",
+    "problem_id": 0,
+    "timestamp": 4620,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 0,
+    "timestamp": 4676,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 0,
+    "timestamp": 4683,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110418",
+    "problem_id": 6,
+    "timestamp": 4704,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 0,
+    "timestamp": 4721,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 0,
+    "timestamp": 4721,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 8,
+    "timestamp": 4758,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 2,
+    "timestamp": 4766,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 14,
+    "timestamp": 4785,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 4,
+    "timestamp": 4798,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 0,
+    "timestamp": 4802,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110342",
+    "problem_id": 6,
+    "timestamp": 4804,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 0,
+    "timestamp": 4826,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 5,
+    "timestamp": 4852,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 0,
+    "timestamp": 4861,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 0,
+    "timestamp": 4874,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 0,
+    "timestamp": 4907,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 0,
+    "timestamp": 4919,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110308",
+    "problem_id": 6,
+    "timestamp": 4920,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110422",
+    "problem_id": 5,
+    "timestamp": 4944,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110308",
+    "problem_id": 6,
+    "timestamp": 4983,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 2,
+    "timestamp": 4990,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 0,
+    "timestamp": 4991,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 0,
+    "timestamp": 5023,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 5,
+    "timestamp": 5026,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 2,
+    "timestamp": 5035,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 6,
+    "timestamp": 5064,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 0,
+    "timestamp": 5066,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 5067,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 5,
+    "timestamp": 5071,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 0,
+    "timestamp": 5074,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 0,
+    "timestamp": 5078,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490204",
+    "problem_id": 6,
+    "timestamp": 5083,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 0,
+    "timestamp": 5084,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 0,
+    "timestamp": 5094,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 6,
+    "timestamp": 5101,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110328",
+    "problem_id": 0,
+    "timestamp": 5106,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 5106,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110225",
+    "problem_id": 8,
+    "timestamp": 5162,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 0,
+    "timestamp": 5187,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 14,
+    "timestamp": 5187,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 14,
+    "timestamp": 5202,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490204",
+    "problem_id": 6,
+    "timestamp": 5222,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 0,
+    "timestamp": 5229,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110225",
+    "problem_id": 8,
+    "timestamp": 5281,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 0,
+    "timestamp": 5290,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110418",
+    "problem_id": 6,
+    "timestamp": 5320,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 2,
+    "timestamp": 5353,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 0,
+    "timestamp": 5393,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 6,
+    "timestamp": 5398,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 14,
+    "timestamp": 5403,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 5445,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 14,
+    "timestamp": 5514,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026490127",
+    "problem_id": 6,
+    "timestamp": 5547,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 0,
+    "timestamp": 5552,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110427",
+    "problem_id": 8,
+    "timestamp": 5564,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 4,
+    "timestamp": 5628,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110427",
+    "problem_id": 8,
+    "timestamp": 5640,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490204",
+    "problem_id": 6,
+    "timestamp": 5643,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 0,
+    "timestamp": 5668,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 0,
+    "timestamp": 5693,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 0,
+    "timestamp": 5693,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 6,
+    "timestamp": 5702,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 5,
+    "timestamp": 5706,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110225",
+    "problem_id": 13,
+    "timestamp": 5713,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 6,
+    "timestamp": 5730,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 0,
+    "timestamp": 5737,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 0,
+    "timestamp": 5755,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 4,
+    "timestamp": 5797,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 13,
+    "timestamp": 5816,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 0,
+    "timestamp": 5817,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 6,
+    "timestamp": 5836,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 6,
+    "timestamp": 5888,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 4,
+    "timestamp": 5944,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110144",
+    "problem_id": 8,
+    "timestamp": 5971,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 0,
+    "timestamp": 6061,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 0,
+    "timestamp": 6079,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_25_1_2025110143",
+    "problem_id": 5,
+    "timestamp": 6110,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 6,
+    "timestamp": 6126,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 0,
+    "timestamp": 6133,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 0,
+    "timestamp": 6134,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 8,
+    "timestamp": 6136,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026490127",
+    "problem_id": 4,
+    "timestamp": 6143,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110144",
+    "problem_id": 8,
+    "timestamp": 6153,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026490127",
+    "problem_id": 4,
+    "timestamp": 6154,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 0,
+    "timestamp": 6174,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 4,
+    "timestamp": 6176,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026490127",
+    "problem_id": 4,
+    "timestamp": 6193,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 2,
+    "timestamp": 6202,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 7,
+    "timestamp": 6218,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 5,
+    "timestamp": 6238,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 5,
+    "timestamp": 6259,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 0,
+    "timestamp": 6274,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110427",
+    "problem_id": 8,
+    "timestamp": 6302,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 0,
+    "timestamp": 6308,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 0,
+    "timestamp": 6317,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 5,
+    "timestamp": 6326,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 0,
+    "timestamp": 6336,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 10,
+    "timestamp": 6340,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_2025110143",
+    "problem_id": 5,
+    "timestamp": 6340,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 13,
+    "timestamp": 6341,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 0,
+    "timestamp": 6347,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 5,
+    "timestamp": 6377,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 0,
+    "timestamp": 6410,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 0,
+    "timestamp": 6410,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110150",
+    "problem_id": 5,
+    "timestamp": 6440,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 0,
+    "timestamp": 6484,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 0,
+    "timestamp": 6485,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 2,
+    "timestamp": 6486,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 5,
+    "timestamp": 6500,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110143",
+    "problem_id": 5,
+    "timestamp": 6523,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 6,
+    "timestamp": 6542,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 0,
+    "timestamp": 6546,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 6,
+    "timestamp": 6553,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110422",
+    "problem_id": 13,
+    "timestamp": 6565,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 0,
+    "timestamp": 6568,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 0,
+    "timestamp": 6568,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 6,
+    "timestamp": 6569,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 0,
+    "timestamp": 6570,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 2,
+    "timestamp": 6587,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 5,
+    "timestamp": 6602,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 0,
+    "timestamp": 6647,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110422",
+    "problem_id": 13,
+    "timestamp": 6651,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 10,
+    "timestamp": 6686,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 6,
+    "timestamp": 6693,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 4,
+    "timestamp": 6697,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110150",
+    "problem_id": 5,
+    "timestamp": 6721,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 5,
+    "timestamp": 6736,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 5,
+    "timestamp": 6743,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 10,
+    "timestamp": 6749,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 5,
+    "timestamp": 6767,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 13,
+    "timestamp": 6815,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110319",
+    "problem_id": 2,
+    "timestamp": 6820,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 13,
+    "timestamp": 6842,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 6,
+    "timestamp": 6855,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 13,
+    "timestamp": 6865,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 0,
+    "timestamp": 6875,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110150",
+    "problem_id": 5,
+    "timestamp": 6875,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 0,
+    "timestamp": 6885,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 6888,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 5,
+    "timestamp": 6890,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 0,
+    "timestamp": 6912,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 0,
+    "timestamp": 7006,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110342",
+    "problem_id": 5,
+    "timestamp": 7025,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 6,
+    "timestamp": 7042,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 5,
+    "timestamp": 7043,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 0,
+    "timestamp": 7087,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 13,
+    "timestamp": 7129,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 0,
+    "timestamp": 7162,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 2,
+    "timestamp": 7165,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 5,
+    "timestamp": 7185,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_25_1_2025110143",
+    "problem_id": 5,
+    "timestamp": 7207,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 0,
+    "timestamp": 7218,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 4,
+    "timestamp": 7231,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 5,
+    "timestamp": 7239,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 8,
+    "timestamp": 7242,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 4,
+    "timestamp": 7270,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110143",
+    "problem_id": 5,
+    "timestamp": 7311,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 6,
+    "timestamp": 7317,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110427",
+    "problem_id": 8,
+    "timestamp": 7336,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 8,
+    "timestamp": 7346,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110123",
+    "problem_id": 6,
+    "timestamp": 7359,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 1,
+    "timestamp": 7409,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 4,
+    "timestamp": 7464,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110137",
+    "problem_id": 2,
+    "timestamp": 7492,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 10,
+    "timestamp": 7504,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 0,
+    "timestamp": 7505,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 4,
+    "timestamp": 7521,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 5,
+    "timestamp": 7558,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 8,
+    "timestamp": 7565,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 6,
+    "timestamp": 7596,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110123",
+    "problem_id": 6,
+    "timestamp": 7596,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 1,
+    "timestamp": 7603,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 4,
+    "timestamp": 7604,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110123",
+    "problem_id": 6,
+    "timestamp": 7632,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 0,
+    "timestamp": 7659,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 5,
+    "timestamp": 7713,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_2025110143",
+    "problem_id": 5,
+    "timestamp": 7746,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 6,
+    "timestamp": 7748,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 13,
+    "timestamp": 7748,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 6,
+    "timestamp": 7758,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 8,
+    "timestamp": 7760,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 0,
+    "timestamp": 7790,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 5,
+    "timestamp": 7810,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110123",
+    "problem_id": 6,
+    "timestamp": 7841,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 6,
+    "timestamp": 7859,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110127",
+    "problem_id": 5,
+    "timestamp": 7879,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110503",
+    "problem_id": 6,
+    "timestamp": 7888,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 6,
+    "timestamp": 7891,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 13,
+    "timestamp": 7894,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 6,
+    "timestamp": 7896,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 6,
+    "timestamp": 7902,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110143",
+    "problem_id": 5,
+    "timestamp": 7918,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 4,
+    "timestamp": 7965,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 6,
+    "timestamp": 7968,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 6,
+    "timestamp": 7980,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 6,
+    "timestamp": 7986,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 5,
+    "timestamp": 7991,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 4,
+    "timestamp": 8035,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110123",
+    "problem_id": 5,
+    "timestamp": 8062,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 4,
+    "timestamp": 8077,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 4,
+    "timestamp": 8084,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 6,
+    "timestamp": 8105,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 3,
+    "timestamp": 8115,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 6,
+    "timestamp": 8161,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 5,
+    "timestamp": 8171,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 4,
+    "timestamp": 8191,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110319",
+    "problem_id": 6,
+    "timestamp": 8250,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 5,
+    "timestamp": 8264,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 6,
+    "timestamp": 8277,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110418",
+    "problem_id": 6,
+    "timestamp": 8310,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 5,
+    "timestamp": 8324,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 13,
+    "timestamp": 8335,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 0,
+    "timestamp": 8351,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 4,
+    "timestamp": 8397,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 5,
+    "timestamp": 8397,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026110127",
+    "problem_id": 5,
+    "timestamp": 8399,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110144",
+    "problem_id": 6,
+    "timestamp": 8417,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 8,
+    "timestamp": 8447,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 0,
+    "timestamp": 8465,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 7,
+    "timestamp": 8498,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 0,
+    "timestamp": 8500,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 10,
+    "timestamp": 8501,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110342",
+    "problem_id": 5,
+    "timestamp": 8516,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110144",
+    "problem_id": 6,
+    "timestamp": 8542,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110144",
+    "problem_id": 6,
+    "timestamp": 8554,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 7,
+    "timestamp": 8558,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 8,
+    "timestamp": 8584,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110144",
+    "problem_id": 6,
+    "timestamp": 8639,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 7,
+    "timestamp": 8689,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 0,
+    "timestamp": 8760,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110225",
+    "problem_id": 0,
+    "timestamp": 8782,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110144",
+    "problem_id": 6,
+    "timestamp": 8795,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 6,
+    "timestamp": 8808,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110342",
+    "problem_id": 5,
+    "timestamp": 8809,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110225",
+    "problem_id": 0,
+    "timestamp": 8815,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 0,
+    "timestamp": 8828,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 0,
+    "timestamp": 8849,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 5,
+    "timestamp": 8867,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110143",
+    "problem_id": 5,
+    "timestamp": 8867,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 8,
+    "timestamp": 8882,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 8,
+    "timestamp": 8883,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 8,
+    "timestamp": 8890,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 5,
+    "timestamp": 8893,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110127",
+    "problem_id": 6,
+    "timestamp": 8907,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 7,
+    "timestamp": 8937,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 5,
+    "timestamp": 8972,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 5,
+    "timestamp": 8980,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 13,
+    "timestamp": 9005,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 5,
+    "timestamp": 9020,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 5,
+    "timestamp": 9027,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 5,
+    "timestamp": 9032,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 10,
+    "timestamp": 9033,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 1,
+    "timestamp": 9056,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110127",
+    "problem_id": 5,
+    "timestamp": 9058,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 13,
+    "timestamp": 9064,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 11,
+    "timestamp": 9072,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 13,
+    "timestamp": 9116,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 8,
+    "timestamp": 9143,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 6,
+    "timestamp": 9145,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 6,
+    "timestamp": 9158,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 13,
+    "timestamp": 9165,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 7,
+    "timestamp": 9173,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 8,
+    "timestamp": 9187,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 5,
+    "timestamp": 9236,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110150",
+    "problem_id": 5,
+    "timestamp": 9289,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 10,
+    "timestamp": 9297,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 8,
+    "timestamp": 9342,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 10,
+    "timestamp": 9356,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 5,
+    "timestamp": 9362,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 5,
+    "timestamp": 9365,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 4,
+    "timestamp": 9365,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 8,
+    "timestamp": 9380,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 10,
+    "timestamp": 9392,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 5,
+    "timestamp": 9393,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 6,
+    "timestamp": 9434,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 4,
+    "timestamp": 9434,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110144",
+    "problem_id": 8,
+    "timestamp": 9435,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_25_1_2025110143",
+    "problem_id": 0,
+    "timestamp": 9437,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 8,
+    "timestamp": 9439,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 5,
+    "timestamp": 9444,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 13,
+    "timestamp": 9529,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 4,
+    "timestamp": 9592,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 6,
+    "timestamp": 9677,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_25_1_2025110109",
+    "problem_id": 5,
+    "timestamp": 9693,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 13,
+    "timestamp": 9700,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 8,
+    "timestamp": 9716,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 13,
+    "timestamp": 9768,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 2,
+    "timestamp": 9815,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 13,
+    "timestamp": 9819,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 6,
+    "timestamp": 9824,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 0,
+    "timestamp": 9848,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 13,
+    "timestamp": 9875,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 0,
+    "timestamp": 9877,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 6,
+    "timestamp": 9914,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 10,
+    "timestamp": 9975,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 10001,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 10,
+    "timestamp": 10012,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 10060,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 5,
+    "timestamp": 10168,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 8,
+    "timestamp": 10216,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 10244,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 13,
+    "timestamp": 10250,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110415",
+    "problem_id": 13,
+    "timestamp": 10267,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 6,
+    "timestamp": 10381,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 8,
+    "timestamp": 10382,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 6,
+    "timestamp": 10389,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 6,
+    "timestamp": 10438,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 5,
+    "timestamp": 10498,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 6,
+    "timestamp": 10499,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 6,
+    "timestamp": 10529,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 2,
+    "timestamp": 10567,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110127",
+    "problem_id": 2,
+    "timestamp": 10619,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 0,
+    "timestamp": 10720,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 5,
+    "timestamp": 10750,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 2,
+    "timestamp": 10755,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110127",
+    "problem_id": 2,
+    "timestamp": 10771,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 10824,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 10840,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 6,
+    "timestamp": 10864,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 5,
+    "timestamp": 10888,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 5,
+    "timestamp": 10895,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 6,
+    "timestamp": 10910,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 2,
+    "timestamp": 10921,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 10967,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 2,
+    "timestamp": 10969,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 6,
+    "timestamp": 10970,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 2,
+    "timestamp": 10987,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110127",
+    "problem_id": 5,
+    "timestamp": 10992,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 11029,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 5,
+    "timestamp": 11047,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 11050,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 5,
+    "timestamp": 11119,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 5,
+    "timestamp": 11120,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 11128,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 5,
+    "timestamp": 11136,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 5,
+    "timestamp": 11137,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 2,
+    "timestamp": 11143,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 5,
+    "timestamp": 11151,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490204",
+    "problem_id": 5,
+    "timestamp": 11161,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 2,
+    "timestamp": 11177,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 11190,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026490127",
+    "problem_id": 5,
+    "timestamp": 11215,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 5,
+    "timestamp": 11241,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 5,
+    "timestamp": 11246,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 2,
+    "timestamp": 11248,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 5,
+    "timestamp": 11257,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490204",
+    "problem_id": 5,
+    "timestamp": 11285,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110127",
+    "problem_id": 6,
+    "timestamp": 11294,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 14,
+    "timestamp": 11336,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 3,
+    "timestamp": 11352,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 5,
+    "timestamp": 11363,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 2,
+    "timestamp": 11388,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 5,
+    "timestamp": 11395,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110412",
+    "problem_id": 5,
+    "timestamp": 11399,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 0,
+    "timestamp": 11475,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 5,
+    "timestamp": 11495,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 13,
+    "timestamp": 11508,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110150",
+    "problem_id": 5,
+    "timestamp": 11532,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 5,
+    "timestamp": 11548,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 13,
+    "timestamp": 11567,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110410",
+    "problem_id": 5,
+    "timestamp": 11584,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 6,
+    "timestamp": 11603,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 0,
+    "timestamp": 11621,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 5,
+    "timestamp": 11648,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 6,
+    "timestamp": 11654,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026490127",
+    "problem_id": 6,
+    "timestamp": 11709,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 11719,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 0,
+    "timestamp": 11727,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_5_2026110503",
+    "problem_id": 0,
+    "timestamp": 11736,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 6,
+    "timestamp": 11748,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 6,
+    "timestamp": 11762,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 5,
+    "timestamp": 11777,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 0,
+    "timestamp": 11793,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 5,
+    "timestamp": 11828,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 6,
+    "timestamp": 11846,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 0,
+    "timestamp": 11862,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 14,
+    "timestamp": 11868,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 0,
+    "timestamp": 11922,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 11989,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 3,
+    "timestamp": 11996,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 12004,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 5,
+    "timestamp": 12015,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 0,
+    "timestamp": 12025,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 6,
+    "timestamp": 12041,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110411",
+    "problem_id": 0,
+    "timestamp": 12071,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 3,
+    "timestamp": 12072,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 12097,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 5,
+    "timestamp": 12124,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 12125,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 12139,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 0,
+    "timestamp": 12144,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_5_2026110503",
+    "problem_id": 0,
+    "timestamp": 12178,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 3,
+    "timestamp": 12198,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110225",
+    "problem_id": 5,
+    "timestamp": 12211,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 0,
+    "timestamp": 12215,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 12218,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 5,
+    "timestamp": 12272,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 12298,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 3,
+    "timestamp": 12299,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 5,
+    "timestamp": 12303,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 12316,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 8,
+    "timestamp": 12319,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 12327,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 5,
+    "timestamp": 12336,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 0,
+    "timestamp": 12372,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 3,
+    "timestamp": 12424,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 0,
+    "timestamp": 12460,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 12579,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 6,
+    "timestamp": 12587,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 3,
+    "timestamp": 12599,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 12603,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 5,
+    "timestamp": 12612,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 6,
+    "timestamp": 12635,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 12688,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 6,
+    "timestamp": 12708,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 12731,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 6,
+    "timestamp": 12737,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 3,
+    "timestamp": 12740,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110330",
+    "problem_id": 8,
+    "timestamp": 12766,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 8,
+    "timestamp": 12767,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 0,
+    "timestamp": 12798,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110427",
+    "problem_id": 0,
+    "timestamp": 12801,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 10,
+    "timestamp": 12896,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110503",
+    "problem_id": 0,
+    "timestamp": 12915,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 4,
+    "timestamp": 12917,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 5,
+    "timestamp": 12945,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 0,
+    "timestamp": 12954,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_5_2026110503",
+    "problem_id": 0,
+    "timestamp": 13010,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 8,
+    "timestamp": 13028,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 0,
+    "timestamp": 13082,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 6,
+    "timestamp": 13096,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 0,
+    "timestamp": 13101,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_5_2026110503",
+    "problem_id": 0,
+    "timestamp": 13120,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 8,
+    "timestamp": 13136,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 0,
+    "timestamp": 13137,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 5,
+    "timestamp": 13173,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 10,
+    "timestamp": 13191,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 0,
+    "timestamp": 13198,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_1_2026490127",
+    "problem_id": 10,
+    "timestamp": 13220,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 5,
+    "timestamp": 13245,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 5,
+    "timestamp": 13250,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 10,
+    "timestamp": 13269,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 5,
+    "timestamp": 13281,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110302",
+    "problem_id": 0,
+    "timestamp": 13284,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110427",
+    "problem_id": 0,
+    "timestamp": 13284,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 5,
+    "timestamp": 13368,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110144",
+    "problem_id": 8,
+    "timestamp": 13373,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 5,
+    "timestamp": 13397,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 5,
+    "timestamp": 13401,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 0,
+    "timestamp": 13422,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_1_2026490127",
+    "problem_id": 0,
+    "timestamp": 13431,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 6,
+    "timestamp": 13448,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 6,
+    "timestamp": 13460,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 10,
+    "timestamp": 13479,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_5_2026110503",
+    "problem_id": 0,
+    "timestamp": 13486,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 5,
+    "timestamp": 13507,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_5_2026110503",
+    "problem_id": 0,
+    "timestamp": 13523,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 8,
+    "timestamp": 13524,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 0,
+    "timestamp": 13532,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 0,
+    "timestamp": 13552,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 3,
+    "timestamp": 13553,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 0,
+    "timestamp": 13556,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 13571,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 13,
+    "timestamp": 13594,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110225",
+    "problem_id": 8,
+    "timestamp": 13597,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110503",
+    "problem_id": 6,
+    "timestamp": 13612,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 5,
+    "timestamp": 13622,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 14,
+    "timestamp": 13628,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 13,
+    "timestamp": 13644,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 3,
+    "timestamp": 13664,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110427",
+    "problem_id": 0,
+    "timestamp": 13664,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 8,
+    "timestamp": 13671,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 5,
+    "timestamp": 13683,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 0,
+    "timestamp": 13728,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 14,
+    "timestamp": 13750,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 10,
+    "timestamp": 13788,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 10,
+    "timestamp": 13844,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 13920,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 10,
+    "timestamp": 13928,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 13950,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 13,
+    "timestamp": 13994,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 0,
+    "timestamp": 13996,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 10,
+    "timestamp": 14001,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 14019,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 5,
+    "timestamp": 14024,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 0,
+    "timestamp": 14066,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 8,
+    "timestamp": 14085,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 0,
+    "timestamp": 14086,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 5,
+    "timestamp": 14086,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 5,
+    "timestamp": 14089,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 14089,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 14147,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 5,
+    "timestamp": 14152,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 14,
+    "timestamp": 14224,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 8,
+    "timestamp": 14224,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 14235,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 5,
+    "timestamp": 14247,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 6,
+    "timestamp": 14253,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 14283,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 14308,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 14,
+    "timestamp": 14313,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 5,
+    "timestamp": 14339,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 14341,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 5,
+    "timestamp": 14390,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 0,
+    "timestamp": 14404,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 0,
+    "timestamp": 14453,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 14,
+    "timestamp": 14462,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 0,
+    "timestamp": 14470,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 14472,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 5,
+    "timestamp": 14481,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_5_2026110503",
+    "problem_id": 6,
+    "timestamp": 14515,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 13,
+    "timestamp": 14538,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 0,
+    "timestamp": 14549,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 10,
+    "timestamp": 14554,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 0,
+    "timestamp": 14555,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 10,
+    "timestamp": 14568,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 5,
+    "timestamp": 14570,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 14589,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 14,
+    "timestamp": 14607,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 10,
+    "timestamp": 14707,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 10,
+    "timestamp": 14724,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 5,
+    "timestamp": 14823,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_25_1_1145141919",
+    "problem_id": 12,
+    "timestamp": 14863,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 4,
+    "timestamp": 14983,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 14,
+    "timestamp": 15099,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 14,
+    "timestamp": 15127,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 14,
+    "timestamp": 15149,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 2,
+    "timestamp": 15182,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 14,
+    "timestamp": 15223,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 2,
+    "timestamp": 15305,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 8,
+    "timestamp": 15306,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 6,
+    "timestamp": 15313,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 14,
+    "timestamp": 15382,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 14,
+    "timestamp": 15387,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 14,
+    "timestamp": 15405,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 6,
+    "timestamp": 15412,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 2,
+    "timestamp": 15460,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 2,
+    "timestamp": 15481,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 5,
+    "timestamp": 15498,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 6,
+    "timestamp": 15535,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 2,
+    "timestamp": 15579,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 14,
+    "timestamp": 15582,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 2,
+    "timestamp": 15613,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 5,
+    "timestamp": 15642,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110411",
+    "problem_id": 13,
+    "timestamp": 15656,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 4,
+    "timestamp": 15698,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 14,
+    "timestamp": 15703,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490249",
+    "problem_id": 2,
+    "timestamp": 15731,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110423",
+    "problem_id": 6,
+    "timestamp": 15839,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 14,
+    "timestamp": 15901,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 11,
+    "timestamp": 15901,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 11,
+    "timestamp": 15913,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 14,
+    "timestamp": 16005,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110503",
+    "problem_id": 0,
+    "timestamp": 16027,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 14,
+    "timestamp": 16063,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 14,
+    "timestamp": 16079,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 14,
+    "timestamp": 16112,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 14,
+    "timestamp": 16146,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 14,
+    "timestamp": 16199,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 5,
+    "timestamp": 16212,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 14,
+    "timestamp": 16223,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 0,
+    "timestamp": 16234,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 14,
+    "timestamp": 16260,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 14,
+    "timestamp": 16262,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 5,
+    "timestamp": 16268,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 5,
+    "timestamp": 16276,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 14,
+    "timestamp": 16279,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 6,
+    "timestamp": 16284,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 4,
+    "timestamp": 16292,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 14,
+    "timestamp": 16300,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 14,
+    "timestamp": 16310,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110348",
+    "problem_id": 14,
+    "timestamp": 16324,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 5,
+    "timestamp": 16326,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 11,
+    "timestamp": 16344,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 14,
+    "timestamp": 16390,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 14,
+    "timestamp": 16397,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 16412,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 14,
+    "timestamp": 16421,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 14,
+    "timestamp": 16427,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 5,
+    "timestamp": 16455,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 14,
+    "timestamp": 16460,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 14,
+    "timestamp": 16466,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026490243",
+    "problem_id": 14,
+    "timestamp": 16482,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 11,
+    "timestamp": 16510,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 5,
+    "timestamp": 16562,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_4_2026110427",
+    "problem_id": 5,
+    "timestamp": 16563,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 16573,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 14,
+    "timestamp": 16579,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 3,
+    "timestamp": 16657,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 4,
+    "timestamp": 16661,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 0,
+    "timestamp": 16673,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 13,
+    "timestamp": 16697,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 14,
+    "timestamp": 16703,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 5,
+    "timestamp": 16740,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 14,
+    "timestamp": 16757,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026100631",
+    "problem_id": 8,
+    "timestamp": 16781,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110503",
+    "problem_id": 0,
+    "timestamp": 16802,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 13,
+    "timestamp": 16805,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 14,
+    "timestamp": 16848,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 11,
+    "timestamp": 16864,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 5,
+    "timestamp": 16874,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 0,
+    "timestamp": 16902,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 13,
+    "timestamp": 16947,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 14,
+    "timestamp": 16978,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 11,
+    "timestamp": 17006,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 0,
+    "timestamp": 17011,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_4_2026110442",
+    "problem_id": 13,
+    "timestamp": 17015,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 11,
+    "timestamp": 17054,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 6,
+    "timestamp": 17068,
+    "status": "correct"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 11,
+    "timestamp": 17094,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 5,
+    "timestamp": 17135,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 5,
+    "timestamp": 17155,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 5,
+    "timestamp": 17159,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 2,
+    "timestamp": 17165,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490205",
+    "problem_id": 8,
+    "timestamp": 17194,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 14,
+    "timestamp": 17207,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 5,
+    "timestamp": 17215,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 2,
+    "timestamp": 17217,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 4,
+    "timestamp": 17235,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110109",
+    "problem_id": 6,
+    "timestamp": 17258,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 14,
+    "timestamp": 17259,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 2,
+    "timestamp": 17314,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 5,
+    "timestamp": 17350,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 8,
+    "timestamp": 17369,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 3,
+    "timestamp": 17382,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 2,
+    "timestamp": 17395,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490204",
+    "problem_id": 5,
+    "timestamp": 17412,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 17416,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 2,
+    "timestamp": 17425,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490204",
+    "problem_id": 5,
+    "timestamp": 17435,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 14,
+    "timestamp": 17453,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 0,
+    "timestamp": 17477,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 5,
+    "timestamp": 17495,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 10,
+    "timestamp": 17511,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 10,
+    "timestamp": 17517,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026490204",
+    "problem_id": 5,
+    "timestamp": 17534,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110204",
+    "problem_id": 4,
+    "timestamp": 17566,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 2,
+    "timestamp": 17574,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 2,
+    "timestamp": 17624,
+    "status": "runtime_error"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 4,
+    "timestamp": 17637,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 14,
+    "timestamp": 17643,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_4_2026110411",
+    "problem_id": 4,
+    "timestamp": 17670,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "dx_26_8_2026060845",
+    "problem_id": 2,
+    "timestamp": 17725,
+    "status": "correct"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 14,
+    "timestamp": 17816,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 10,
+    "timestamp": 17822,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "dx_26_6_2026190607",
+    "problem_id": 3,
+    "timestamp": 17835,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 10,
+    "timestamp": 17838,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 14,
+    "timestamp": 17858,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 14,
+    "timestamp": 17862,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_1_2026110112",
+    "problem_id": 14,
+    "timestamp": 17875,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 10,
+    "timestamp": 17892,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110225",
+    "problem_id": 5,
+    "timestamp": 17908,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 10,
+    "timestamp": 17923,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026110241",
+    "problem_id": 0,
+    "timestamp": 17927,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_2_2026510223",
+    "problem_id": 5,
+    "timestamp": 17930,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110247",
+    "problem_id": 5,
+    "timestamp": 17935,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110333",
+    "problem_id": 10,
+    "timestamp": 17937,
+    "status": "time_limit_exceeded"
+  },
+  {
+    "team_id": "kh_26_3_2026110335",
+    "problem_id": 5,
+    "timestamp": 17953,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110323",
+    "problem_id": 14,
+    "timestamp": 17960,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110240",
+    "problem_id": 10,
+    "timestamp": 17974,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_2_2026110225",
+    "problem_id": 8,
+    "timestamp": 17975,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_3_2026110315",
+    "problem_id": 0,
+    "timestamp": 17977,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026110245",
+    "problem_id": 6,
+    "timestamp": 17993,
+    "status": "compilation_error"
+  },
+  {
+    "team_id": "kh_26_2_2026490231",
+    "problem_id": 8,
+    "timestamp": 17993,
+    "status": "wrong_answer"
+  },
+  {
+    "team_id": "kh_26_5_2026110556",
+    "problem_id": 6,
+    "timestamp": 17994,
+    "status": "runtime_error"
+  }
+]
